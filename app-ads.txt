@@ -1,0 +1,2 @@
+# Remove the # from the next line and put your AdMob publisher number in place of the X's
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
